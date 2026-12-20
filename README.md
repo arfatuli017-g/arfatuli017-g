@@ -1,11 +1,7 @@
 ## Hi there 👋
 - 🔭 I’m currently a final year student, Major Management Studies
 - 🌱 I’m currently learning AI Tools
-- 💬 Ask me about ... 
-- 📫 How to reach me: ...
 - 😄 Pronouns: ... He/Him
-- ⚡ Fun fact: ... 
-
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/arfatul-islamni) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arfatuli017@gmail.com) 
